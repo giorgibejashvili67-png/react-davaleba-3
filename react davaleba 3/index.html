@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOGIN PAGE -->
+  <div id="login-page" class="login">
+    <h2>Login</h2>
+
+    <input type="email" id="email" placeholder="Enter email" />
+    <input type="password" id="password" placeholder="Enter password" />
+
+    <button id="loginBtn" disabled>Login</button>
+  </div>
+
+  <!-- MAIN PAGE -->
+  <div id="main-page" class="hidden">
+    <h1>Users</h1>
+
+    <div id="users-container" class="users"></div>
+
+    <button id="loadMoreBtn">Load more users</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
